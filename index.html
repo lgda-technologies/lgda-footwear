@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LIVE GREAT DIE AWESOME — Footwear Department</title>
+<meta name="description" content="LGDA Track Low 01. Archive status: open. 19 numbered pairs. $185 Founder Allocation.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1ea;color:#0a0a0a;font-family:Arial,Helvetica,sans-serif}
+.wrap{max-width:980px;margin:auto;padding:48px 24px 80px}.mark{font-size:64px;font-weight:900;letter-spacing:-4px}
+h1{font-size:clamp(44px,9vw,96px);line-height:.92;letter-spacing:-3px;margin:24px 0}
+.small{letter-spacing:.18em;text-transform:uppercase;font-size:13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:40px 0}
+.cell{border-top:2px solid #0a0a0a;padding:16px 0}.cell b{display:block;font-size:28px;margin-top:6px}
+img{width:100%;display:block;margin:48px 0}.dark{background:#0a0a0a;color:#f4f1ea;padding:48px 24px;margin:64px -24px}
+label{display:block;margin:18px 0 6px;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+input,select{width:100%;padding:16px;font-size:18px;border:2px solid #0a0a0a;background:#fff;color:#0a0a0a}
+button{width:100%;padding:20px;margin-top:24px;background:#0a0a0a;color:#f4f1ea;border:0;font-size:18px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.dark button{background:#f4f1ea;color:#0a0a0a}.fine{font-size:14px;line-height:1.6;opacity:.85}
+a{color:inherit}@media(max-width:640px){.grid{grid-template-columns:1fr}}
+</style></head><body><main class="wrap">
+<div class="mark">LIVE GREAT.<br>DIE AWESOME.</div>
+<p class="small">Footwear Department / Phoenix, Arizona</p>
+<h1>SHAPE<br>OVER NOISE.</h1>
+<div class="grid">
+<div class="cell">Archive status<b>OPEN</b></div><div class="cell">Current allocation<b>TRACK LOW 01</b></div>
+<div class="cell">Units<b>19 numbered pairs</b></div><div class="cell">Price<b>$185</b></div>
+</div>
+<img src="poster.jpg" alt="LGDA Track Low 01 specimen poster">
+<p class="small">Some things are remembered.</p>
+<h1>Built because permanence is impossible.</h1>
+<p style="font-size:24px;line-height:1.4">Made to be worn. Not collected.</p>
+<img src="hero.jpg" alt="LGDA Track Low Off White Light Grey Gum render">
+<div class="grid">
+<div class="cell">Article<b>TL-01</b></div><div class="cell">Status<b>Allocation open</b></div>
+<div class="cell">Production<b>Built to order</b></div><div class="cell">Colorway<b>Off White / Gum</b></div>
+</div>
+<p>Intended for movement.</p>
+<section class="dark" id="allocation">
+<p class="small">Private allocation / Waitlist</p>
+<h1>Request a pair.</h1>
+<p style="font-size:20px;line-height:1.5">$65 refundable deposit locks a numbered pair. $120 balance only after the physical sample is approved and you have seen real photographs. Renders are shown. No ship date is promised until the factory confirms it in writing.</p>
+<form id="f">
+<label>Email</label><input id="email" type="email" required placeholder="you@example.com">
+<label>Size US</label><select id="size"><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option selected>9</option><option>10</option><option>11</option><option>12</option><option>13</option></select>
+<label>City</label><input id="city" required placeholder="Phoenix">
+<label><input id="ack" type="checkbox" required style="width:auto"> I understand this is a pre-order allocation and the $65 deposit is refundable before production lock.</label>
+<button type="submit">Enter allocation</button>
+<p class="fine" id="msg">Submitting opens a prepared email to the Footwear Department. Your request is recorded when that email is sent. We reply personally with pair number and deposit link.</p>
+</form></section>
+<p class="small">Specimen</p>
+<p class="fine">12oz cotton canvas upper. Light-grey suede overlays. Cotton laces. Padded collar. Reinforced heel tab. Tonal stitching. Cement construction. Gum waffle outsole. Unisex, US 4–13 whole sizes. Fit guidance will be confirmed from the physical sample before balance is due; size changes are free until production lock.</p>
+<p class="fine"><a href="lookbook.pdf">Edition 01 lookbook (PDF)</a></p>
+<p class="fine">Terms: Edition 01 is a capped pre-order, not in-stock inventory. $65 deposit refundable in full before production lock, automatic refund if lock does not occur by the published deadline. $120 balance only after sample approval, factory slot and lead time confirmed in writing, and real sample photos shared. Defects on arrival: repair, replace, or refund. Taxes, duties and shipping shown before balance payment.</p>
+<p class="small" style="margin-top:64px">Nothing lasts. Wear accordingly.</p>
+<p class="small">Footwear Department</p>
+</main><script>
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+const email=document.getElementById('email').value,size=document.getElementById('size').value,city=document.getElementById('city').value;
+const subject=encodeURIComponent('LGDA-TL-001 Edition 01 allocation request — US '+size);
+const body=encodeURIComponent('Footwear Department —\n\nRequesting one pair.\nEmail: '+email+'\nSize: US '+size+'\nCity: '+city+'\nColorway: Off White / Light Grey / Gum\nPrice acknowledged: $185 ($65 refundable deposit, $120 after sample approval)\n');
+location.href='mailto:lgda.technologies31@gmail.com?subject='+subject+'&body='+body;
+document.getElementById('msg').textContent='Your allocation email is prepared. Send it to record your request. We reply personally with pair number and deposit link.';});
+</script></body></html>
