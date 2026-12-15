@@ -1,1 +1,31 @@
-{"department":"LGDA","rule":"LGDA never asks to be believed. LGDA leaves enough evidence that belief becomes unnecessary.","entries":[{"id":"Archive 0001","event":"First autonomous agent music purchase completed","date":"2026-12-08","evidence":"Wallet-to-wallet settlement to LGDA payTo address; $0.20 total settled across 4 plays and 2 payers as of 2026-12-11","status":"verified"},{"id":"Archive 0002","event":"Footwear Department allocation opened","date":"2026-12-15","article":"LGDA-TL-001","units":19,"price_usd":185,"status":"open","holders_issued":0}]}
+{
+ "department": "LGDA",
+ "rule": "LGDA never asks to be believed. LGDA leaves enough evidence that belief becomes unnecessary.",
+ "entries": [
+  {
+   "id": "Archive 0001",
+   "event": "First autonomous agent music purchase completed",
+   "date": "2026-12-08",
+   "evidence": "Wallet-to-wallet settlement to LGDA payTo address; $0.20 total settled across 4 plays and 2 payers as of 2026-12-11",
+   "status": "verified"
+  },
+  {
+   "id": "Archive 0002",
+   "event": "Footwear Department allocation opened",
+   "date": "2026-12-15",
+   "article": "LGDA-TL-001",
+   "units": 19,
+   "price_usd": 185,
+   "status": "open",
+   "holders_issued": 0
+  },
+  {
+   "id": "Archive 0003",
+   "event": "Experiment 0003 transmission sent to 45 prior LGDA contacts",
+   "date": "2026-12-15",
+   "hypothesis": "\u22651 paid allocation per 45 recipients",
+   "observation_ends": "2026-12-29",
+   "status": "running"
+  }
+ ]
+}
