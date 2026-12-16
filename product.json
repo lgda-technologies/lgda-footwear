@@ -54,6 +54,11 @@
       "price_usd": 750,
       "payment_link": "https://buy.stripe.com/cNibJ32rTeU3fQKa7RbZe02",
       "details": "https://lgda-technologies.github.io/lgda-footwear/verify.html"
+    },
+    "measured_session": {
+      "price_usd": 50,
+      "payment_link": "https://buy.stripe.com/6oUeVfc2tbHR6gadk3bZe04",
+      "note": "Private measured listening session with signed receipt. Wellness/educational, not a medical device."
     }
   }
 }
